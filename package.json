@@ -22,5 +22,9 @@
   "license": "Apache-2.0",
   "peerDependencies": {
     "@google/genai": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/faizfrds/leaftrail-js.git"
   }
 }
