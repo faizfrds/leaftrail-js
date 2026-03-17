@@ -1,0 +1,26 @@
+{
+  "name": "@faizfrds/leaftrail",
+  "version": "1.2.0",
+  "description": "Environmental impact observability for Google Gemini API calls",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "sustainability",
+    "gemini",
+    "ai",
+    "carbon-footprint",
+    "observability"
+  ],
+  "author": "Faiz Firdaus",
+  "license": "Apache-2.0",
+  "peerDependencies": {
+    "@google/genai": "^1.0.0"
+  }
+}
